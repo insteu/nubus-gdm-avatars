@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2026 tanatata
+SPDX-FileCopyrightText: 2026 insteu
 SPDX-License-Identifier: GPL-2.0-or-later
 -->
 # nubus-gdm-avatars
@@ -225,13 +225,13 @@ icon remain intact.
 Prebuilt packages for Ubuntu 26.04 are built by GitHub Actions and can be
 found in two places:
 
-- **Releases:** <https://github.com/tanatata/nubus-gdm-avatars/releases>
+- **Releases:** <https://github.com/insteu/nubus-gdm-avatars/releases>
   – published releases contain the binary package (`.deb`) as well as the
   Debian source package (`.dsc` and `.tar.xz`), plus `.changes` and
   `.buildinfo`. GitHub additionally offers the repository snapshot as
   "Source code (zip)" and "Source code (tar.gz)".
 - **Actions artifacts:**
-  <https://github.com/tanatata/nubus-gdm-avatars/actions/workflows/release-deb.yml>
+  <https://github.com/insteu/nubus-gdm-avatars/actions/workflows/release-deb.yml>
   – every build (including a merge to `main`) provides the package as the
   `nubus-gdm-avatars-ubuntu-26.04` artifact. Artifacts are retained for a
   limited time (GitHub retention period) and downloading them may require

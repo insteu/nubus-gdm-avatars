@@ -1,4 +1,4 @@
-# SPDX-FileCopyrightText: 2026 tanatata
+# SPDX-FileCopyrightText: 2026 insteu
 # SPDX-License-Identifier: GPL-2.0-or-later
 usr/bin/sync-gdm-avatars-from-nubus usr/bin
 usr/share/pam-configs/nubus-gdm-avatars usr/share/pam-configs

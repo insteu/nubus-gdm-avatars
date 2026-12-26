@@ -13,7 +13,7 @@ nubus-gdm-avatars (0.9.5) resolute; urgency=medium
   * Add systemd to Depends for busctl, and extend the test suite for default,
     disabled and failing refresh calls plus icon preservation.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Thu, 17 Dec 2026 22:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Thu, 17 Dec 2026 22:00:00 +0100
 
 nubus-gdm-avatars (0.9.4) resolute; urgency=medium
 
@@ -33,7 +33,7 @@ nubus-gdm-avatars (0.9.4) resolute; urgency=medium
     profiles/icons, legacy state migration, stale-icon read errors and LDAP
     parser failures; update documentation accordingly.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Thu, 17 Dec 2026 16:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Thu, 17 Dec 2026 16:00:00 +0100
 
 nubus-gdm-avatars (0.9.3) resolute; urgency=medium
 
@@ -48,7 +48,7 @@ nubus-gdm-avatars (0.9.3) resolute; urgency=medium
   * Update configuration, documentation, man page, agents.md and tests for
     timeout handling and the asynchronous PAM trigger.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Thu, 17 Dec 2026 12:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Thu, 17 Dec 2026 12:00:00 +0100
 
 nubus-gdm-avatars (0.9.2) resolute; urgency=medium
 
@@ -62,7 +62,7 @@ nubus-gdm-avatars (0.9.2) resolute; urgency=medium
   * Update config comments, README, man page, agents.md and tests for the new
     mode, including debug output and non-matching users.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Sat, 12 Dec 2026 13:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Sat, 12 Dec 2026 13:00:00 +0100
 
 nubus-gdm-avatars (0.9.1) resolute; urgency=medium
 
@@ -81,7 +81,7 @@ nubus-gdm-avatars (0.9.1) resolute; urgency=medium
   * Extend the test suite for change detection, debug output, the new
     ONLY_LOCAL_HOMES semantics, and the HIDE_FILTERED_USERS default.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Sat, 12 Dec 2026 12:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Sat, 12 Dec 2026 12:00:00 +0100
 
 nubus-gdm-avatars (0.9.0) resolute; urgency=medium
 
@@ -97,14 +97,14 @@ nubus-gdm-avatars (0.9.0) resolute; urgency=medium
   * Extend the test suite for stale-account handling and both sync modes.
   * Update man page, README, config comments and agents.md.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Wed, 09 Dec 2026 10:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Wed, 09 Dec 2026 10:00:00 +0100
 
 nubus-gdm-avatars (0.8.2) resolute; urgency=medium
 
   * Add a man page for sync-gdm-avatars-from-nubus, clearing the lintian
     no-manual-page warning.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Tue, 08 Dec 2026 15:10:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Tue, 08 Dec 2026 15:10:00 +0100
 
 nubus-gdm-avatars (0.8.1) resolute; urgency=medium
 
@@ -120,7 +120,7 @@ nubus-gdm-avatars (0.8.1) resolute; urgency=medium
     workflow artifact and attach it to the GitHub release.
   * Ignore debhelper build artifacts in git.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Tue, 08 Dec 2026 14:30:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Tue, 08 Dec 2026 14:30:00 +0100
 
 nubus-gdm-avatars (0.8.0) resolute; urgency=medium
 
@@ -128,7 +128,7 @@ nubus-gdm-avatars (0.8.0) resolute; urgency=medium
   * Explicitly register config.conf as a dpkg conffile.
   * Harden systemd service.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Tue, 08 Dec 2026 12:00:00 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Tue, 08 Dec 2026 12:00:00 +0100
 
 nubus-gdm-avatars (0.7.0) resolute; urgency=medium
 
@@ -143,7 +143,7 @@ nubus-gdm-avatars (0.7.0) resolute; urgency=medium
     add a self-contained test script.
   * Add systemd service hardening.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Sun, 29 Nov 2026 18:36:32 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Sun, 29 Nov 2026 18:36:32 +0100
 
 nubus-gdm-avatars (0.6.0) resolute; urgency=medium
 
@@ -154,4 +154,4 @@ nubus-gdm-avatars (0.6.0) resolute; urgency=medium
     /etc/machine.secret created during the domain join.
   * Require univention-domain-join-cli as a runtime dependency.
 
- -- tanatata <30723010+tanatata@users.noreply.github.com>  Sun, 29 Nov 2026 18:26:33 +0100
+ -- insteu <30723010+insteu@users.noreply.github.com>  Sun, 29 Nov 2026 18:26:33 +0100

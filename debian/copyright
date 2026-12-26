@@ -1,9 +1,9 @@
 Format: https://www.debian.org/doc/packaging-manuals/copyright-format/1.0/
 Upstream-Name: nubus-gdm-avatars
-Source: https://github.com/tanatata/nubus-gdm-avatars
+Source: https://github.com/insteu/nubus-gdm-avatars
 
 Files: *
-Copyright: 2026 tanatata
+Copyright: 2026 insteu
 License: GPL-2+
  This program is free software; you can redistribute it and/or modify
  it under the terms of the GNU General Public License as published by

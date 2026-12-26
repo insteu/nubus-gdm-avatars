@@ -1,5 +1,5 @@
 <!--
-SPDX-FileCopyrightText: 2026 tanatata
+SPDX-FileCopyrightText: 2026 insteu
 SPDX-License-Identifier: GPL-2.0-or-later
 -->
 # Agents Instructions & Guidelines: nubus-gdm-avatars

@@ -1,14 +1,14 @@
-# SPDX-FileCopyrightText: 2026 tanatata
+# SPDX-FileCopyrightText: 2026 insteu
 # SPDX-License-Identifier: GPL-2.0-or-later
 Source: nubus-gdm-avatars
 Section: admin
 Priority: optional
-Maintainer: tanatata <30723010+tanatata@users.noreply.github.com>
+Maintainer: insteu <30723010+insteu@users.noreply.github.com>
 Build-Depends: debhelper-compat (= 13)
 Rules-Requires-Root: no
 Standards-Version: 4.7.4
 Testsuite: autopkgtest
-Homepage: https://github.com/tanatata/nubus-gdm-avatars
+Homepage: https://github.com/insteu/nubus-gdm-avatars
 
 Package: nubus-gdm-avatars
 Architecture: all
