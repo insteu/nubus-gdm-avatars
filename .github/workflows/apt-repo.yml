@@ -1,0 +1,53 @@
+name: Update APT Repository
+
+on:
+  release:
+    types: [published]
+
+permissions:
+  contents: write
+
+jobs:
+  build-apt-repo:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout gh-pages (to keep previous versions, if any)
+        uses: actions/checkout@v4
+        with:
+          ref: gh-pages
+          path: repo
+        continue-on-error: true
+
+      - name: Create repo directory if first run
+        run: mkdir -p repo
+
+      - name: Download release .deb assets
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh release download "${{ github.event.release.tag_name }}" \
+            --repo "${{ github.repository }}" \
+            --pattern "*.deb" \
+            --dir repo/
+
+      - name: Import GPG key and export public key
+        run: |
+          echo "${{ secrets.PGPSIGNINGKEY }}" | gpg --batch --import
+          KEY_ID=$(gpg --list-secret-keys --with-colons | awk -F: '/^sec:/ {print $5; exit}')
+          echo "KEY_ID=$KEY_ID" >> $GITHUB_ENV
+          gpg --armor --export "$KEY_ID" > repo/public.key
+
+      - name: Generate and sign APT metadata
+        working-directory: repo
+        run: |
+          dpkg-scanpackages --multiversion . > Packages
+          gzip -k -f Packages
+          apt-ftparchive release . > Release
+          gpg --batch --yes --default-key "$KEY_ID" -abs -o Release.gpg Release
+          gpg --batch --yes --default-key "$KEY_ID" --clearsign -o InRelease Release
+
+      - name: Deploy to GitHub Pages
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./repo
