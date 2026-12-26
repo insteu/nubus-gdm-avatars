@@ -1,0 +1,26 @@
+Package: nubus-gdm-avatars
+Version: 0.9.5
+Architecture: all
+Maintainer: insteu <30723010+insteu@users.noreply.github.com>
+Installed-Size: 62
+Depends: accountsservice, dconf-cli, ldap-utils, libpam-modules, libpam-runtime, sssd, systemd, univention-domain-join-cli
+Recommends: gdm3
+Filename: ./nubus-gdm-avatars_0.9.5_all.deb
+Size: 16962
+MD5sum: 2a21081ac4eabcfbf5e04a67754032bf
+SHA1: 8a72b8377a58ee8ef8628ca022b299426d363045
+SHA256: e7eee202b19bbde86590f56afeb64c47e0bbd9318b9b4178601b6386edbe0d6a
+Section: admin
+Priority: optional
+Homepage: https://github.com/insteu/nubus-gdm-avatars
+Description: Sync Univention Nubus LDAP jpegPhoto avatars to Ubuntu GDM3
+ Synchronizes LDAP jpegPhoto profile images from Univention Nubus into
+ the Ubuntu AccountsService.  It also hides filtered accounts in GDM3.
+ .
+ LDAP connection details are read from sssd.conf and the bind password
+ from /etc/machine.secret, which is created during the domain join by
+ univention-domain-join-cli.
+ .
+ A systemd timer syncs hourly and shortly after boot; a PAM profile also
+ starts a sync asynchronously at interactive login.
+
